@@ -363,6 +363,10 @@ function closeDrawer() {
             <strong>{{ turn.question }}</strong>
             <span>{{ turn.projectName }}</span>
           </div>
+          <div class="turn-workdir">
+            <span>工作目錄</span>
+            <code>{{ turn.projectPath }}</code>
+          </div>
           <div class="turn-meta">
             <span>{{ turn.model }}</span>
             <span>input {{ formatTokens(turn.inputTokens) }}</span>

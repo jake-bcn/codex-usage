@@ -40,3 +40,11 @@
     修改本地查詢和統計codex usage  的node 網頁應用
 #### 需求
   1. slide 的寬度 再寬多 30%；
+
+
+#### 技能 
+   利用 skills: superpowers
+#### 目標：
+    修改本地查詢和統計codex usage  的node 網頁應用
+#### 需求
+  1. detail slider 每個問題下面 順便加多一個 工作目錄
