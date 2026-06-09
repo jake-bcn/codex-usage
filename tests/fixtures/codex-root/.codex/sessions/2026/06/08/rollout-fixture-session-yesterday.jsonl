@@ -1,0 +1,4 @@
+{"timestamp":"2026-06-08T12:00:00.000Z","type":"session_meta","payload":{"id":"fixture-session-yesterday","timestamp":"2026-06-08T12:00:00.000Z","cwd":"/var/www/html/example/project-b"}}
+{"timestamp":"2026-06-08T12:00:01.000Z","type":"event_msg","payload":{"type":"user_message","message":"yesterday question"}}
+{"timestamp":"2026-06-08T12:00:02.000Z","type":"event_msg","payload":{"type":"token_count","info":{"last_token_usage":{"input_tokens":7,"cached_input_tokens":1,"output_tokens":2}}}}
+{"timestamp":"2026-06-08T12:00:03.000Z","type":"event_msg","payload":{"type":"task_complete","turn_id":"fixture-turn-yesterday"}}
